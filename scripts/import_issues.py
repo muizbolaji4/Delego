@@ -15,6 +15,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+import utils.transport
+import utils.session
 DEFAULT_REPO = "DelegoLabs/Delego"
 BACKLOG = os.path.join(
     os.path.dirname(os.path.abspath(__file__)),
